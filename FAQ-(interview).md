@@ -5,7 +5,7 @@
 – Memorijske jedinice (memory unit)
 – Ulazno-izlazne jedinice (input/output unit)
 
-**References: **
+**References:**
 [link1](https://pcarhitektura.wordpress.com/fon-nojmanova-arhitektura/ )
 [link2](https://www.slideshare.net/YongHeuiCho/basic-computer-architecture-52614569)
 
