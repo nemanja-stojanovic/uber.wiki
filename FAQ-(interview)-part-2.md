@@ -51,6 +51,7 @@ A network is defined as a group (2 or more) of systems such as Windows desktop a
 </dl>
 **References:**
 [link1](https://codeburst.io/javascript-pass-by-value-and-pass-by-reference-in-javascript-fcf10305aa9c)
+
 # 20. Koja je razlika izmedju "Pass by Value" i "Pass by Reference"?
 <dl>
   <dt>Pass by Value</dt>
@@ -82,7 +83,7 @@ Javascript always pass by value so changing the value of the variable never chan
 [link1](https://www.scribd.com/doc/56472501/Kompajleri-i-interpreteri)
 
 
-# 21. SOLID:
+# 22. SOLID:
 In object-oriented computer programming, the term SOLID is a mnemonic acronym for five design principles intended to make software designs more understandable, flexible and maintainable. The principles are a subset of many principles promoted by Robert C. Martin. Though they apply to any object-oriented design, the SOLID principles can also form a core philosophy for methodologies such as agile development or adaptive software development. The SOLID acronym was introduced by Michael Feathers.
 <dl>
   <dt>Single responsibility principle</dt>
@@ -101,7 +102,7 @@ In object-oriented computer programming, the term SOLID is a mnemonic acronym fo
 [link1](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design))
 [link2](https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design)
 
-# 22. DRY:
+# 23. DRY:
 <dl>
   <dt>Dont Repeat Yourself</dt>
   <dd>In software engineering, don't repeat yourself (DRY) is a principle of software development aimed at reducing repetition of software patterns, replacing it with abstractions, or repetition of the same data, using data normalization to avoid redundancy.</dd>
@@ -111,7 +112,7 @@ In object-oriented computer programming, the term SOLID is a mnemonic acronym fo
 [link1](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
 [link1](https://www.codementor.io/joshuaaroke/dry-code-vs-wet-code-89xjwv11w)
 
-# 23. KISS:
+# 24. KISS:
 <dl>
   <dt>Keep It Simple, Stupid</dt>
   <dd>KISS is an acronym for "Keep it simple, stupid" as a design principle noted by the U.S. Navy in 1960. The KISS principle states that most systems work best if they are kept simple rather than made complicated; therefore simplicity should be a key goal in design and unnecessary complexity should be avoided.</dd>
@@ -121,7 +122,98 @@ In object-oriented computer programming, the term SOLID is a mnemonic acronym fo
 [link1](https://softwareengineering.stackexchange.com/questions/178294/kiss-principle-applied-to-programming-language-design)
 [link1](https://simpleprogrammer.com/kiss-one-best-practice-to-rule-them-all/)
 
-# 21. SOLID:
+
+# 25. Programske paradigme:
+Programming paradigms are a way to classify programming languages based on their features. Languages can be classified into multiple paradigms.
+<dl>
+  <dt>Procedural programming</dt>
+  <dd>Procedural programming, derived from structured programming, based upon the concept of the procedure call. Procedures, also known as routines, subroutines, or functions, simply contain a series of computational steps to be carried out.</dd>
+  <dt>Object-oriented programming (OOP)</dt>
+  <dd>Object-oriented programming (OOP) is a programming paradigm based on the concept of "objects", which may contain data, in the form of fields, often known as attributes; and code, in the form of procedures, often known as methods. A feature of objects is that an object's procedures can access and often modify the data fields of the object with which they are associated (objects have a notion of "this" or "self"). </dd>
+  <dt>Functional programming</dt>
+  <dd>In computer science, functional programming is a programming paradigm—a style of building the structure and elements of computer programs—that treats computation as the evaluation of mathematical functions and avoids changing-state and mutable data. It is a declarative programming paradigm, which means programming is done with expressions[1] or declarations[2] instead of statements. </dd>
+  <dt>Declarative programming </dt>
+  <dd>declarative programming is a programming paradigm—a style of building the structure and elements of computer programs—that expresses the logic of a computation without describing its control flow</dd>
+</dl>
+
+**References:**
+[link1](https://en.wikipedia.org/wiki/Comparison_of_programming_paradigms)
+
+# 26. Abstract class vs Interface
+<dl>
+  <dt>Interfaces</dt>
+  <dd>An interface is a contract: The guy writing the interface says, "hey, I accept things looking that way", and the guy using the interface says "OK, the class I write looks that way".
+An interface is an empty shell. There are only the signatures of the methods, which implies that the methods do not have a body. The interface can't do anything. It's just a pattern.
+Implementing an interface consumes very little CPU, because it's not a class, just a bunch of names, and therefore there isn't any expensive look-up to do. It's great when it matters, such as in embedded devices.</dd>
+  <dt>Abstract classes</dt>
+  <dd>Abstract classes, unlike interfaces, are classes. They are more expensive to use, because there is a look-up to do when you inherit from them.
+Abstract classes look a lot like interfaces, but they have something more: You can define a behavior for them. It's more about a guy saying, "these classes should look like that, and they have that in common, so fill in the blanks!".</dd>
+</dl>
+
+**References:**
+[link1](https://stackoverflow.com/questions/1913098/what-is-the-difference-between-an-interface-and-abstract-class?rq=1)
+
+# 27. Virtual method:
+<dl>
+  <dt></dt>
+  <dd>In object-oriented programming, in languages such as C++, and Object Pascal, a virtual function or virtual method is an inheritable and overridable function or method for which dynamic dispatch is facilitated. This concept is an important part of the (runtime) polymorphism portion of object-oriented programming (OOP). In short, a virtual function defines a target function to be executed, but the target might not be known at compile time.</dd>
+</dl>
+
+**References:**
+[link1](https://en.wikipedia.org/wiki/Virtual_function)
+
+# 28. Static method vs Instance method:
+<dl>
+  <dt></dt>
+  <dd>Instance method are methods which require an object of its class to be created before it can be called. ... Instance or non static methods are invoked by using object reference. Static methods can't access instance methods and instance variables directly.</dd>
+</dl>
+
+**References:**
+[link1](https://stackoverflow.com/questions/11993077/difference-between-static-methods-and-instance-methods)
+
+# 29. Method overload vs override:
+<dl>
+  <dt>Overloading :(same function name but different signature)</dt>
+  <dd>
+1. Two or more methods having the same name with different arugment in same class is known as Overloading.
+
+2. Overloading is used when you want to extend the functionlity.
+
+3. Overloading is known as compile time polymorphism</dd>
+  <dt>Overriding :(same function name but same signature)</dt>
+
+  <dd>
+
+1. Two or more methods having the same method name and same arugment in parent class and child class in known as overriding.
+
+2. Overriding is used when you want to reuse the existing functionlity.
+
+3. Overriding is known as run time polymorphism</dd>
+</dl>
+
+**References:**
+[link1](https://www.youth4work.com/Talent/Core-Java/Forum/117848-overloading-and-overriding)
+
+# 30. Design patterns (Singleton, Factory, Decorator):
+<dl>
+  <dt>Singleton</dt>
+  <dd>Singleton pattern is one of the simplest design patterns. This type of design pattern comes under creational pattern as this pattern provides one of the best ways to create an object.
+
+This pattern involves a single class which is responsible to create an object while making sure that only single object gets created. This class provides a way to access its only object which can be accessed directly without need to instantiate the object of the class.</dd>
+  <dt>Factory</dt>
+  <dd>Factory pattern is one of the most used design patterns in Java. This type of design pattern comes under creational pattern as this pattern provides one of the best ways to create an object.
+
+In Factory pattern, we create object without exposing the creation logic to the client and refer to newly created object using a common interface.</dd>
+  <dt>Decorator</dt>
+  <dd>Decorator pattern allows a user to add new functionality to an existing object without altering its structure. This type of design pattern comes under structural pattern as this pattern acts as a wrapper to existing class.
+
+This pattern creates a decorator class which wraps the original class and provides additional functionality keeping class methods signature intact.</dd>
+</dl>
+
+**References:**
+[link1](https://www.tutorialspoint.com/design_pattern/factory_pattern.htm)
+
+# 31. SOLID:
 <dl>
   <dt></dt>
   <dd></dd>
@@ -129,3 +221,13 @@ In object-oriented computer programming, the term SOLID is a mnemonic acronym fo
 
 **References:**
 [link1](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)
+
+# 32. SOLID:
+<dl>
+  <dt></dt>
+  <dd></dd>
+</dl>
+
+**References:**
+[link1](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)
+
