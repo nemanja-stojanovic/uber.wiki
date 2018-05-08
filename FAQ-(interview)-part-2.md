@@ -38,6 +38,7 @@ A network is defined as a group (2 or more) of systems such as Windows desktop a
 
 **References:**
 [link1](http://techgenix.com/top-5-networking-issues-windows-clients/)
+
 # 19. Sta je to Garbage Collector?
 <dl>
   <dd>The main purpose of garbage collection is to allow the programmer not to worry about memory management of the objects they create and use, though of course there's no avoiding it sometimes - it is always beneficial to have at least a rough idea of how garbage collection works.</dd>
@@ -49,6 +50,7 @@ A network is defined as a group (2 or more) of systems such as Windows desktop a
   <dd> - Use the var keyword. Any variable created without the var keyword is created at the global scope and is never eligible for garbage collection, presenting the opportunity for a memory leak.</dd>
   </dd>
 </dl>
+
 **References:**
 [link1](https://codeburst.io/javascript-pass-by-value-and-pass-by-reference-in-javascript-fcf10305aa9c)
 
