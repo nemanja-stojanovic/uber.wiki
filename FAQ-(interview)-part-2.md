@@ -213,21 +213,42 @@ This pattern creates a decorator class which wraps the original class and provid
 **References:**
 [link1](https://www.tutorialspoint.com/design_pattern/factory_pattern.htm)
 
-# 31. SOLID:
+# 31. Sta je "unit testing":
 <dl>
   <dt></dt>
-  <dd></dd>
+  <dd>In computer programming, unit testing is a software testing method by which individual units of source code, sets of one or more computer program modules together with associated control data, usage procedures, and operating procedures, are tested to determine whether they are fit for use
+Unit testing is commonly automated, but may still be performed manually. The IEEE does not favor one over the other.[6] The objective in unit testing is to isolate a unit and validate its correctness. A manual approach to unit testing may employ a step-by-step instructional document. However, automation is efficient for achieving this, and enables the many benefits listed in this article. Conversely, if not planned carefully, a careless manual unit test case may execute as an integration test case that involves many software components, and thus preclude the achievement of most if not all of the goals established for unit testing.</dd>
 </dl>
 
 **References:**
-[link1](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)
+[link1](https://en.wikipedia.org/wiki/Unit_testing)
 
-# 32. SOLID:
+# 32. Sta je to Continuous Integration / Continuous Delivery? Kako se `unit testing` uklapa u CI/CD?:
 <dl>
-  <dt></dt>
-  <dd></dd>
+  <dt>Continuous Integration</dt>
+  <dd>Continuous Integration (CI) is the process of automating the build and testing of code every time a team member commits changes to version control. CI encourages developers to share their code and unit tests by merging their changes into a shared version control repository after every small task completion. Committing code triggers an automated build system to grab the latest code from the shared repository and to build, test, and validate the full master branch (also known as the trunk or main).
+
+CI emerged as a best practice because software developers often work in isolation, and then they need to integrate their changes with the rest of the team’s code base. Waiting days or weeks to integrate code creates many merge conflicts, hard to fix bugs, diverging code strategies, and duplicated efforts. CI requires the development team’s code be merged to a shared version control branch continuously to avoid these problems.</dd>
+  <dt>Continuous Delivery</dt>
+  <dd>Continuous Delivery is the ability to get changes of all types—including new features, configuration changes, bug fixes and experiments—into production, or into the hands of users, safely and quickly in a sustainable way.
+
+The goal is to make deployments—whether of a large-scale distributed system, a complex production environment, an embedded system, or an app—predictable, routine affairs that can be performed on demand.
+
+We achieve all this by ensuring our code is always in a deployable state, even in the face of teams of thousands of developers making changes on a daily basis. We thus completely eliminate the integration, testing and hardening phases that traditionally followed “dev complete”, as well as code freezes.</dd>
+  <dt>Continuous Testing</dt>
+  <dd>The key to building quality into our software is making sure we can get fast feedback on the impact of changes. Traditionally, extensive use was made of manual inspection of code changes and manual testing (testers following documentation describing the steps required to test the various functions of the system) in order to demonstrate the correctness of the system. This type of testing was normally done in a phase following “dev complete”. However this strategy have several drawbacks:
+
+Manual regression testing takes a long time and is relatively expensive to perform, creating a bottleneck that prevents us releasing software more frequently, and getting feedback to developers weeks (and sometimes months) after they wrote the code being tested.
+
+Manual tests and inspections are not very reliable, since people are notoriously poor at performing repetitive tasks such as regression testing manually, and it is extremely hard to predict the impact of a set of changes on a complex software system through inspection.
+
+When systems are evolving over time, as is the case in modern software products and services, we have to spend considerable effort updating test documentation to keep it up-to-date.
+
+In order to build quality in to software, we need to adopt a different approach. Our goal is to run many different types of tests—both manual and automated—continually throughout the delivery process.</dd>
 </dl>
 
 **References:**
-[link1](https://en.wikipedia.org/wiki/SOLID_(object-oriented_design)
+[link1](https://docs.microsoft.com/en-us/azure/devops/what-is-continuous-integration)
+[link2](https://continuousdelivery.com/)
+[link3](https://continuousdelivery.com/foundations/test-automation/)
 
